@@ -139,6 +139,7 @@ export default function WrittenTestPage() {
 
       <RelatedLinks
         links={[
+          { href: "/resources/cdl-written-test/tailgating-question", label: "The Tailgating Question, Explained" },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },
           { href: "/resources/cdl-pre-trip", label: "California CDL Pre-Trip Inspection" },
           { href: "/resources/cdl-air-brakes/psi", label: "Air Brake PSI Numbers" },

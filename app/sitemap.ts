@@ -4,8 +4,10 @@ import { site } from "@/lib/site";
 export default function sitemap(): MetadataRoute.Sitemap {
   const resources = [
     "/resources/cdl-written-test",
+    "/resources/cdl-written-test/tailgating-question",
     "/resources/cdl-study-guide",
     "/resources/cdl-pre-trip",
+    "/resources/cdl-pre-trip/how-to-memorize",
     "/resources/cdl-air-brakes/psi",
     "/resources/cdl-air-brakes/cut-out-pressure",
     "/resources/cdl-air-brakes/cut-in-pressure",

@@ -185,6 +185,7 @@ export default function PreTripPage() {
 
       <RelatedLinks
         links={[
+          { href: "/resources/cdl-pre-trip/how-to-memorize", label: "How to Memorize the Pre-Trip" },
           { href: "/resources/cdl-written-test", label: "California CDL Written Test" },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },
           { href: "/resources/cdl-air-brakes/psi", label: "Air Brake PSI Numbers" },
