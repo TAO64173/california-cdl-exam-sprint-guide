@@ -142,6 +142,7 @@ export default function WrittenTestPage() {
           { href: "/resources/cdl-written-test/tailgating-question", label: "The Tailgating Question, Explained" },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },
           { href: "/resources/cdl-pre-trip", label: "California CDL Pre-Trip Inspection" },
+          { href: "/resources/cdl-air-brakes/how-to-pass", label: "How to Pass the CDL Air Brakes Test" },
           { href: "/resources/cdl-air-brakes/psi", label: "Air Brake PSI Numbers" },
           { href: "/resources/cdl-air-brakes/cut-out-pressure", label: "Cut-Out Pressure (125 PSI)" },
           { href: "/resources/cdl-air-brakes/cut-in-pressure", label: "Cut-In Pressure (100 PSI)" },

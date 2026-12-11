@@ -119,6 +119,7 @@ export default function PsiPage() {
 
       <RelatedLinks
         links={[
+          { href: "/resources/cdl-air-brakes/how-to-pass", label: "How to Pass the CDL Air Brakes Test" },
           { href: "/resources/cdl-written-test", label: "California CDL Written Test" },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },
           { href: "/resources/cdl-air-brakes/cut-out-pressure", label: "Cut-Out Pressure (125 PSI)" },

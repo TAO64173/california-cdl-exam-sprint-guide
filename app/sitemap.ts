@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/cdl-study-guide",
     "/resources/cdl-pre-trip",
     "/resources/cdl-pre-trip/how-to-memorize",
+    "/resources/cdl-air-brakes/how-to-pass",
     "/resources/cdl-air-brakes/psi",
     "/resources/cdl-air-brakes/cut-out-pressure",
     "/resources/cdl-air-brakes/cut-in-pressure",
