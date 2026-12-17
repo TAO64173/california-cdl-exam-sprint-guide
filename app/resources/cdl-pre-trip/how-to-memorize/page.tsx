@@ -4,12 +4,55 @@ import QuickAnswer from "@/components/resources/QuickAnswer";
 import ProductCta from "@/components/resources/ProductCta";
 import RelatedLinks from "@/components/resources/RelatedLinks";
 import ResourceFaq from "@/components/resources/ResourceFaq";
+import JsonLd from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
   title: "How to Memorize the CDL Pre-Trip Inspection (Without a Perfect Memory)",
   description:
     "Don't memorize a list — memorize a route and a sentence. The two structures that make the CDL pre-trip inspection stick, plus the five air brake check steps.",
   alternates: { canonical: "/resources/cdl-pre-trip/how-to-memorize" },
+};
+
+const routeRows = [
+  { stop: "1. Front", check: "Lights, bumper, mirrors" },
+  { stop: "2. Engine compartment", check: "Oil, coolant, belts, hoses" },
+  { stop: "3. Side", check: "Tires, wheels, brakes, suspension" },
+  { stop: "4. Rear", check: "Lights, doors, reflectors" },
+  { stop: "5. In-cab", check: "Gauges, controls, horn, wipers, lights check — and the air brake check" },
+];
+
+const howToSchema = {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  name: "How to memorize the CDL pre-trip inspection",
+  description:
+    "Memorize a route and a sentence instead of a list: walk the truck in the same order every time and repeat one condition sentence for every part.",
+  step: [
+    {
+      "@type": "HowToStep",
+      position: 1,
+      name: "Walk the same route every time",
+      text: "Front → engine compartment → side → rear → in-cab, in that order on every practice walk. When the route never changes, where you are standing tells you what comes next.",
+    },
+    {
+      "@type": "HowToStep",
+      position: 2,
+      name: "Say one sentence for every part",
+      text: "Point at the part, touch it if you can, and say: \"Properly mounted and secure, not cracked, bent, or broken, no leaks.\" Add one part-specific phrase (tread depth, fluid level, belt condition) where it applies.",
+    },
+    {
+      "@type": "HowToStep",
+      position: 3,
+      name: "Run the five-step air brake check in order",
+      text: "Governor cut-out about 125 PSI; leak test no more than 3 PSI lost in one minute (single vehicle) or 4 PSI (combination) with the foot brake held; low-air warning before 55 PSI in California; spring brakes pop out between 20 and 45 PSI; build-up from 85 to 100 PSI within 45 seconds.",
+    },
+    {
+      "@type": "HowToStep",
+      position: 4,
+      name: "Practice out loud, drill only your misses",
+      text: "Walk the full inspection once a day saying everything out loud — silent reading does not build the performance. Keep a short list of the parts or steps you stumbled on and repeat just those between full walks.",
+    },
+  ],
 };
 
 export default function HowToMemorizePreTripPage() {
@@ -22,7 +65,11 @@ export default function HowToMemorizePreTripPage() {
         { label: "Pre-Trip Inspection", href: "/resources/cdl-pre-trip" },
         { label: "How to Memorize It" },
       ]}
+      path="/resources/cdl-pre-trip/how-to-memorize"
+      dateModified="2026-12-17"
+      lastUpdatedLabel="December 2026"
     >
+      <JsonLd data={howToSchema} />
       <QuickAnswer
         question="How do you memorize the pre-trip inspection?"
         source="California Commercial Driver Handbook (DL-650)"
@@ -55,24 +102,29 @@ export default function HowToMemorizePreTripPage() {
         <h2 className="font-display text-xl font-bold text-navy">
           Structure 1: the same route, every time
         </h2>
-        <ul className="mt-3 list-disc space-y-2 pl-6 text-ink-muted">
-          <li>
-            <strong>Front</strong> — lights, bumper, mirrors.
-          </li>
-          <li>
-            <strong>Engine compartment</strong> — oil, coolant, belts, hoses.
-          </li>
-          <li>
-            <strong>Side</strong> — tires, wheels, brakes, suspension.
-          </li>
-          <li>
-            <strong>Rear</strong> — lights, doors, reflectors.
-          </li>
-          <li>
-            <strong>In-cab</strong> — gauges, controls, horn, wipers, lights check — and the
-            air brake check below.
-          </li>
-        </ul>
+        <div className="mt-4 overflow-x-auto rounded-sm border border-line">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-navy text-white">
+              <tr>
+                <th className="px-4 py-3 font-display font-semibold">Stop on the route</th>
+                <th className="px-4 py-3 font-display font-semibold">What you check there</th>
+                <th className="px-4 py-3 font-display font-semibold">What you say</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line bg-white">
+              {routeRows.map((row) => (
+                <tr key={row.stop}>
+                  <td className="px-4 py-3 font-medium text-ink">{row.stop}</td>
+                  <td className="px-4 py-3 text-ink-muted">{row.check}</td>
+                  <td className="px-4 py-3 text-ink-muted">
+                    &ldquo;Properly mounted and secure, not cracked, bent, or broken, no
+                    leaks.&rdquo;
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
         <p className="mt-3 text-ink-muted">
           When the route never changes, your feet remember what your brain forgets. On test
           day, if you go blank, you don&apos;t think &ldquo;what comes next on the list?&rdquo;

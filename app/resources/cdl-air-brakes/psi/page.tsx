@@ -3,6 +3,7 @@ import ResourcePage from "@/components/resources/ResourcePage";
 import QuickAnswer from "@/components/resources/QuickAnswer";
 import ProductCta from "@/components/resources/ProductCta";
 import RelatedLinks from "@/components/resources/RelatedLinks";
+import ResourceFaq from "@/components/resources/ResourceFaq";
 import { airBrakeFacts } from "@/content/resources/air-brakes";
 
 export const metadata: Metadata = {
@@ -25,6 +26,9 @@ export default function PsiPage() {
       title="CDL Air Brake PSI Numbers"
       description="All the air brake PSI numbers for the California CDL test, in one table."
       crumbs={[{ label: "Home", href: "/" }, { label: "Air Brake PSI Numbers" }]}
+      path="/resources/cdl-air-brakes/psi"
+      dateModified="2026-12-17"
+      lastUpdatedLabel="December 2026"
     >
       <QuickAnswer question="What are the air brake PSI numbers for the CDL test?" source="California Commercial Driver Handbook (DL-650)">
         <p>
@@ -63,29 +67,27 @@ export default function PsiPage() {
         <p className="mt-3 text-ink-muted">
           Leak rates are tested with the engine off, in PSI per minute:
         </p>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          <div className="rounded-sm border border-line bg-paper p-4">
-            <p className="font-display text-xs font-bold uppercase tracking-wide text-navy-700">Static (foot off brake)</p>
-            <ul className="mt-2 space-y-1 text-sm text-ink">
-              {airBrakeFacts.leakRate.static.map((r) => (
-                <li key={r.vehicle} className="flex justify-between">
-                  <span>{r.vehicle}</span>
-                  <span className="font-semibold tabular-nums">{r.value}</span>
-                </li>
+        <div className="mt-4 overflow-x-auto rounded-sm border border-line">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-navy text-white">
+              <tr>
+                <th className="px-4 py-3 font-display font-semibold">Vehicle</th>
+                <th className="px-4 py-3 font-display font-semibold">Static (foot off brake)</th>
+                <th className="px-4 py-3 font-display font-semibold">Applied (foot on brake)</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line bg-white">
+              {airBrakeFacts.leakRate.static.map((row, i) => (
+                <tr key={row.vehicle}>
+                  <td className="px-4 py-3 font-medium text-ink">{row.vehicle}</td>
+                  <td className="px-4 py-3 font-display font-bold tabular-nums text-navy">{row.value}</td>
+                  <td className="px-4 py-3 font-display font-bold tabular-nums text-navy">
+                    {airBrakeFacts.leakRate.applied[i].value}
+                  </td>
+                </tr>
               ))}
-            </ul>
-          </div>
-          <div className="rounded-sm border border-line bg-paper p-4">
-            <p className="font-display text-xs font-bold uppercase tracking-wide text-navy-700">Applied (foot on brake)</p>
-            <ul className="mt-2 space-y-1 text-sm text-ink">
-              {airBrakeFacts.leakRate.applied.map((r) => (
-                <li key={r.vehicle} className="flex justify-between">
-                  <span>{r.vehicle}</span>
-                  <span className="font-semibold tabular-nums">{r.value}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
+            </tbody>
+          </table>
         </div>
         <p className="mt-3 text-xs text-ink-muted">
           Triple-combination leak rates are California DL-650 content — most other states only test single and combination.
@@ -126,6 +128,36 @@ export default function PsiPage() {
           { href: "/resources/cdl-air-brakes/cut-in-pressure", label: "Cut-In Pressure (100 PSI)" },
           { href: "/resources/cdl-air-brakes/low-air-warning", label: "Low Air Warning (55 PSI)" },
           { href: "/resources/cdl-air-brakes/leak-rate", label: "Air Brake Leak Rate" },
+        ]}
+      />
+
+      <ResourceFaq
+        items={[
+          {
+            question: "Is the low-air warning 55 PSI or 60 PSI?",
+            answer:
+              "In California it is 55 PSI: the warning must activate before pressure falls below 55 PSI (legal range 55–75 PSI). Some other states and federal material use 60 PSI, which is why generic guides disagree — memorize your own state handbook's number.",
+          },
+          {
+            question: "What is the difference between governor cut-out and cut-in?",
+            answer:
+              "Cut-out (about 125 PSI, typically 120–140 PSI) is where the compressor stops building pressure because the tanks are fully charged. Cut-in (about 100 PSI) is where the compressor starts pumping again as pressure drops. The test often swaps the two numbers in the wrong answers.",
+          },
+          {
+            question: "At what pressure do the spring brakes pop out?",
+            answer:
+              "At about 20–45 PSI. As you fan the brake pedal down, the low-air warning comes first (before 55 PSI in California), and the spring brakes apply automatically later, in the 20–45 PSI range — never the other way around.",
+          },
+          {
+            question: "What are the air brake leak rate limits?",
+            answer:
+              "Engine off, brakes released (static): no more than 2 PSI per minute for a single vehicle, 3 for a combination, or 5 for a California triple combination. With the brake pedal held down (applied): no more than 3, 4, or 6 PSI per minute respectively.",
+          },
+          {
+            question: "How fast should air pressure build up?",
+            answer:
+              "At fast idle, pressure should rise from 85 to 100 PSI within 45 seconds.",
+          },
         ]}
       />
 

@@ -4,6 +4,7 @@ import QuickAnswer from "@/components/resources/QuickAnswer";
 import ProductCta from "@/components/resources/ProductCta";
 import RelatedLinks from "@/components/resources/RelatedLinks";
 import ResourceFaq from "@/components/resources/ResourceFaq";
+import JsonLd from "@/components/seo/JsonLd";
 import { airBrakeFacts } from "@/content/resources/air-brakes";
 
 export const metadata: Metadata = {
@@ -11,6 +12,66 @@ export const metadata: Metadata = {
   description:
     "The CDL air brakes test is a numbers test. Every pressure number, the leak rates, the three traps that catch people, and the six-step air brake check in examiner order.",
   alternates: { canonical: "/resources/cdl-air-brakes/how-to-pass" },
+};
+
+const numberRows = [
+  { check: "Governor cut-out", value: airBrakeFacts.cutOut.value, note: `Compressor stops building pressure (${airBrakeFacts.cutOut.range})` },
+  { check: "Governor cut-in", value: airBrakeFacts.cutIn.value, note: "Compressor starts building pressure again" },
+  { check: "Air build rate", value: "85 → 100 PSI in 45 seconds", note: "At fast idle" },
+  {
+    check: "Low-air warning",
+    value: `Before ${airBrakeFacts.lowAirWarning.floor} (California)`,
+    note: `Legal range ${airBrakeFacts.lowAirWarning.range}; some other states and federal material use 60 PSI`,
+  },
+  { check: "Spring brakes", value: airBrakeFacts.springBrake.value, note: "Apply automatically as pressure falls into this range" },
+  { check: "Leak rate — static", value: "2 / 3 / 5 PSI per minute", note: "Single / combination / California triple, engine off, brakes released" },
+  { check: "Leak rate — applied", value: "3 / 4 / 6 PSI per minute", note: "Single / combination / California triple, brake pedal held down" },
+];
+
+const howToSchema = {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  name: "How to perform the CDL air brake test",
+  description:
+    "The six-step in-cab air brake check in examiner order, with the California DL-650 pressure numbers.",
+  step: [
+    {
+      "@type": "HowToStep",
+      position: 1,
+      name: "Build pressure",
+      text: `Start the engine and let the air pressure build to governor cut-out, ${airBrakeFacts.cutOut.range} (${airBrakeFacts.cutOut.value} on most trucks). Note the cut-in pressure, ${airBrakeFacts.cutIn.value}, when the compressor kicks back in.`,
+    },
+    {
+      "@type": "HowToStep",
+      position: 2,
+      name: "Check the build rate",
+      text: "At fast idle, pressure should rise from 85 to 100 PSI within 45 seconds.",
+    },
+    {
+      "@type": "HowToStep",
+      position: 3,
+      name: "Static leak test",
+      text: "Shut the engine off, release the parking brake, and watch the gauge for one minute. Lose no more than 2 PSI (single vehicle), 3 PSI (combination), or 5 PSI (California triple combination).",
+    },
+    {
+      "@type": "HowToStep",
+      position: 4,
+      name: "Applied leak test",
+      text: "Hold the brake pedal down firmly for one minute. Loss should be no more than 3 PSI (single), 4 PSI (combination), or 6 PSI (California triple combination).",
+    },
+    {
+      "@type": "HowToStep",
+      position: 5,
+      name: "Low-air warning",
+      text: `Turn the key on (engine off) and fan the brake pedal to drop pressure. The warning light and buzzer must come on before pressure reaches your state's limit: ${airBrakeFacts.lowAirWarning.floor} in California, 60 PSI in some other states and federal material.`,
+    },
+    {
+      "@type": "HowToStep",
+      position: 6,
+      name: "Spring brake test",
+      text: `Keep fanning the pedal. The parking brake knob should pop out and the spring brakes apply automatically when pressure falls to ${airBrakeFacts.springBrake.value}.`,
+    },
+  ],
 };
 
 export default function HowToPassAirBrakesPage() {
@@ -23,7 +84,11 @@ export default function HowToPassAirBrakesPage() {
         { label: "Air Brake PSI Numbers", href: "/resources/cdl-air-brakes/psi" },
         { label: "How to Pass the Air Brakes Test" },
       ]}
+      path="/resources/cdl-air-brakes/how-to-pass"
+      dateModified="2026-12-17"
+      lastUpdatedLabel="December 2026"
     >
+      <JsonLd data={howToSchema} />
       <QuickAnswer
         question="How do I pass the CDL air brakes test?"
         source="California Commercial Driver Handbook (DL-650)"
@@ -87,10 +152,30 @@ export default function HowToPassAirBrakesPage() {
             </a>
           </li>
         </ul>
+        <div className="mt-4 overflow-x-auto rounded-sm border border-line">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-navy text-white">
+              <tr>
+                <th className="px-4 py-3 font-display font-semibold">Check</th>
+                <th className="px-4 py-3 font-display font-semibold">Number</th>
+                <th className="px-4 py-3 font-display font-semibold">What it means</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line bg-white">
+              {numberRows.map((row) => (
+                <tr key={row.check}>
+                  <td className="px-4 py-3 font-medium text-ink">{row.check}</td>
+                  <td className="px-4 py-3 font-display font-bold tabular-nums text-navy">{row.value}</td>
+                  <td className="px-4 py-3 text-ink-muted">{row.note}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
         <p className="mt-3 text-ink-muted">
-          All of these in one table:{" "}
+          The same numbers as a standalone cheat sheet:{" "}
           <a href="/resources/cdl-air-brakes/psi" className="text-navy underline underline-offset-2">
-            the complete air brake PSI cheat sheet
+            the complete air brake PSI numbers page
           </a>
           .
         </p>
@@ -170,6 +255,33 @@ export default function HowToPassAirBrakesPage() {
           </a>{" "}
           for how to drill it.
         </p>
+      </section>
+
+      <section>
+        <h2 className="font-display text-xl font-bold text-navy">
+          Where this shows up on test day
+        </h2>
+        <div className="mt-3 space-y-3 text-ink-muted">
+          <p>
+            <strong className="text-navy">On the written test</strong>, the trap is rarely a
+            number you have never seen — it is a real number attached to the wrong system. A
+            question asks for the governor cut-out and offers 100 PSI (the cut-in) as an
+            option; another asks when the low-air warning must activate and offers 60 PSI,
+            the federal figure, to a California candidate whose handbook says{" "}
+            {airBrakeFacts.lowAirWarning.floor}. If you learned the numbers as a sequence —
+            cut-out, cut-in, warning, spring brakes — each option has a place, and the
+            swapped ones stand out.
+          </p>
+          <p>
+            <strong className="text-navy">In the cab with the examiner</strong>, you perform
+            the six steps above out loud. The examiner is listening for two things: the
+            values, and the order. Fan the pedal down and say the warning number before it
+            buzzes, then keep fanning and say the spring brake range before the knob pops.
+            Candidates lose points by going silent at exactly the moment a number is due —
+            narrating ahead of each event is what turns memorized numbers into a passed
+            check.
+          </p>
+        </div>
       </section>
 
       <section>
