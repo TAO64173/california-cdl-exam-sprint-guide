@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import ResourcePage from "@/components/resources/ResourcePage";
 import QuickAnswer from "@/components/resources/QuickAnswer";
-import ProductCta from "@/components/resources/ProductCta";
 import RelatedLinks from "@/components/resources/RelatedLinks";
 import ResourceFaq from "@/components/resources/ResourceFaq";
+import CheckoutButton from "@/components/product/CheckoutButton";
 import JsonLd from "@/components/seo/JsonLd";
 import { product } from "@/content/product";
 import { airBrakeFacts } from "@/content/resources/air-brakes";
@@ -29,6 +29,78 @@ const breadcrumbSchema = {
     },
   ],
 };
+
+// 60-second self-check. Every value comes from the locked air-brake fact
+// table or the product's locked key numbers — do not edit figures here.
+const selfCheck = [
+  {
+    question: "At what pressure does the air compressor stop filling the tanks (governor cut-out)?",
+    answer: airBrakeFacts.cutOut.value,
+    guideSection: "Air Brakes",
+  },
+  {
+    question: "At what pressure does the compressor start pumping again (governor cut-in)?",
+    answer: airBrakeFacts.cutIn.value,
+    guideSection: "Air Brakes",
+  },
+  {
+    question: "In California, the low air pressure warning must come on before pressure drops to…?",
+    answer: `${airBrakeFacts.lowAirWarning.floor} (California rule; federal material often cites 60 PSI)`,
+    guideSection: "Air Brakes + Exam Traps",
+  },
+  {
+    question: "Spring brakes pop out automatically when pressure falls to…?",
+    answer: airBrakeFacts.springBrake.value,
+    guideSection: "Air Brakes",
+  },
+  {
+    question: "Applied air leak rate limits — single / combination / triple?",
+    answer: "3 / 4 / 6 PSI per minute",
+    guideSection: "Air Brakes",
+  },
+  {
+    question: "Minimum tread depth — steer tires vs. other tires?",
+    answer: "4/32″ steer, 2/32″ other tires",
+    guideSection: "Key Numbers",
+  },
+  {
+    question: "CDL blood alcohol limit?",
+    answer: "0.04%",
+    guideSection: "Key Numbers",
+  },
+  {
+    question: "Warning triangles on a divided highway — placed at what distances?",
+    answer: "10 / 100 / 200 ft",
+    guideSection: "Key Numbers",
+  },
+];
+
+const comparisonRows = [
+  {
+    label: "Cost",
+    handbook: "Free",
+    app: "Weekly or monthly subscription (commonly $6.99/week and up)",
+    guide: `${product.priceLabel} one-time. No subscription, no auto-renewal.`,
+  },
+  {
+    label: "What you get",
+    handbook: "The complete official reference the questions come from",
+    app: "Practice questions and mock tests while you keep paying",
+    guide: "12 pages: key numbers, air brakes, pre-trip checkpoints, exam traps",
+  },
+  {
+    label: "Time it takes",
+    handbook: "Hours of reading, most of it not on your weak spots",
+    app: "Ongoing sessions; access ends when the subscription does",
+    guide: "One focused sitting; yours to re-read on test morning",
+  },
+  {
+    label: "Best for",
+    handbook: "Learning the material the first time",
+    app: "Drilling questions over weeks",
+    guide: "Final review when the test is close and numbers keep slipping",
+  },
+];
 
 const studySteps = [
   {
@@ -93,6 +165,46 @@ export default function StudyGuidePage() {
     >
       <JsonLd data={breadcrumbSchema} />
 
+      {/* Decision zone: who this is for, what gap it fills, price, direct checkout. */}
+      <section className="rounded-sm border border-line bg-navy p-6 text-white">
+        <p className="font-display text-xs font-bold uppercase tracking-wide text-yellow">
+          Decide in 60 seconds
+        </p>
+        <h2 className="mt-2 font-display text-2xl font-extrabold leading-tight">
+          You don&apos;t need another handbook. You need the numbers to stop slipping.
+        </h2>
+        <p className="mt-3 text-sm leading-relaxed text-white/80">
+          Most California CDL permit candidates don&apos;t fail on concepts — they lose points on
+          exact figures: 125 vs. 100 PSI, the 55 PSI California warning rule, leak rates,
+          tread depths. The {product.name} is a {product.pageCount}-page {product.format} that
+          concentrates exactly those numbers, the air brake sequence, pre-trip checkpoints, and
+          the wording traps — built for the final review, not for learning from zero.
+        </p>
+        <ul className="mt-4 space-y-2 text-sm text-white/80">
+          <li>
+            <strong className="text-white">It fits you if</strong> your test is days away, you
+            keep mixing up numbers, or you&apos;re retaking a section you already failed once.
+          </li>
+          <li>
+            <strong className="text-white">Skip it if</strong> you haven&apos;t opened the
+            DL-650 handbook yet — start there first; it&apos;s free and it&apos;s the source.
+          </li>
+        </ul>
+        <div className="mt-5 flex flex-wrap items-center gap-4">
+          <span className="font-display text-3xl font-extrabold text-yellow">
+            {product.priceLabel}
+          </span>
+          <span className="text-sm text-white/70">
+            One-time purchase. No subscription, no auto-renewal.
+          </span>
+        </div>
+        <CheckoutButton className="mt-4 max-w-sm" />
+        <p className="mt-3 text-xs text-white/60">
+          Instant PDF access after payment. Independent study aid — not affiliated with the
+          California DMV, and no guide can guarantee a pass.
+        </p>
+      </section>
+
       <QuickAnswer
         question="How should I study for the California CDL test?"
         source="California Commercial Driver Handbook (DL-650)"
@@ -103,6 +215,69 @@ export default function StudyGuidePage() {
           the concepts, and do a focused last-minute review.
         </p>
       </QuickAnswer>
+
+      <section>
+        <h2 className="font-display text-xl font-bold text-navy">
+          60-Second Self-Check: Where Are Your Gaps?
+        </h2>
+        <p className="mt-3 text-ink-muted">
+          Answer each one out loud before opening it. Every miss points to the section of the
+          guide that fixes it — if you can answer all eight cold, you probably don&apos;t need
+          the guide.
+        </p>
+        <div className="mt-4 space-y-2">
+          {selfCheck.map((item, i) => (
+            <details
+              key={item.question}
+              className="rounded-sm border border-line bg-paper px-4 py-3"
+            >
+              <summary className="cursor-pointer text-sm font-medium text-ink">
+                {i + 1}. {item.question}
+              </summary>
+              <p className="mt-2 text-sm text-ink-muted">
+                <strong className="font-display text-navy">{item.answer}</strong>
+                {" — covered in the guide's "}
+                {item.guideSection} section.
+              </p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <section>
+        <h2 className="font-display text-xl font-bold text-navy">
+          Handbook vs. App Subscription vs. This Guide
+        </h2>
+        <p className="mt-3 text-ink-muted">
+          Three different tools for three different jobs. Here is the honest comparison:
+        </p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full min-w-[560px] border-collapse text-left text-sm">
+            <thead>
+              <tr className="border-b border-line">
+                <th className="py-2 pr-3 font-display text-navy"></th>
+                <th className="py-2 pr-3 font-display text-navy">DL-650 Handbook</th>
+                <th className="py-2 pr-3 font-display text-navy">Prep App</th>
+                <th className="py-2 font-display text-navy">This Guide</th>
+              </tr>
+            </thead>
+            <tbody>
+              {comparisonRows.map((row) => (
+                <tr key={row.label} className="border-b border-line align-top">
+                  <th className="py-3 pr-3 font-medium text-ink">{row.label}</th>
+                  <td className="py-3 pr-3 text-ink-muted">{row.handbook}</td>
+                  <td className="py-3 pr-3 text-ink-muted">{row.app}</td>
+                  <td className="py-3 font-medium text-ink">{row.guide}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-3 text-sm text-ink-muted">
+          The guide does not replace the handbook, and it is not a question bank. It is the
+          short, numbers-first review you run after the handbook — without a weekly bill.
+        </p>
+      </section>
 
       <section>
         <h2 className="font-display text-xl font-bold text-navy">
@@ -201,6 +376,70 @@ export default function StudyGuidePage() {
         </ul>
       </section>
 
+      <section>
+        <h2 className="font-display text-xl font-bold text-navy">
+          Using the 12 Pages Against Your Test Date
+        </h2>
+        <div className="mt-4 space-y-4">
+          <div>
+            <p className="font-medium text-ink">7 days out</p>
+            <p className="mt-1 text-sm text-ink-muted">
+              Read the full guide once, slowly. Mark every number you could not have produced on
+              your own — that list is your study plan for the week, cross-checked against the
+              DL-650 sections it points to.
+            </p>
+          </div>
+          <div>
+            <p className="font-medium text-ink">48 hours out</p>
+            <p className="mt-1 text-sm text-ink-muted">
+              Run the Air Brakes and Key Numbers sections only. Say each figure out loud with its
+              meaning (125 fills, 100 refills, 55 warns, 20–45 locks) until the sequence is
+              automatic.
+            </p>
+          </div>
+          <div>
+            <p className="font-medium text-ink">24 hours out — or retaking after a fail</p>
+            <p className="mt-1 text-sm text-ink-muted">
+              Quick Review and Exam Traps only. If you failed a section, start with that
+              section&apos;s numbers and traps, then re-run the 60-second self-check above until
+              all eight answers come without hesitation.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 className="font-display text-xl font-bold text-navy">Delivery and Support</h2>
+        <ul className="mt-3 list-disc space-y-2 pl-6 text-ink-muted">
+          <li>
+            <strong className="text-ink">Delivery:</strong> after payment you get instant access
+            to the PDF — enter the email you used at checkout on the{" "}
+            <a href="/access" className="text-navy underline underline-offset-2">
+              access page
+            </a>{" "}
+            to download it. It is printable, and the copy you bought stays yours.
+          </li>
+          <li>
+            <strong className="text-ink">Billing:</strong> {product.priceLabel} once. No
+            subscription, no auto-renewal, nothing to cancel.
+          </li>
+          <li>
+            <strong className="text-ink">If something goes wrong:</strong> if you don&apos;t
+            receive access, can&apos;t download the file, or the file is corrupted, contact us
+            and we will fix the delivery or replace the file. Full terms are in the{" "}
+            <a href="/refund" className="text-navy underline underline-offset-2">
+              refund policy
+            </a>
+            .
+          </li>
+          <li>
+            <strong className="text-ink">Honest limits:</strong> this guide does not guarantee
+            you will pass, and it is not affiliated with or endorsed by the California DMV. The
+            DL-650 handbook remains the official source.
+          </li>
+        </ul>
+      </section>
+
       <RelatedLinks
         links={[
           { href: "/resources/cdl-written-test", label: "California CDL Written Test" },
@@ -243,10 +482,29 @@ export default function StudyGuidePage() {
             answer:
               "It's a 12-page PDF built for last-minute review. It concentrates the key numbers, air brake rules, pre-trip checkpoints, and exam traps in one place.",
           },
+          {
+            question: "How do I get the guide after paying?",
+            answer:
+              "Payment is a one-time $9.99 with no subscription. After checkout, enter the email you paid with on the access page to download the PDF instantly.",
+          },
         ]}
       />
 
-      <ProductCta />
+      {/* Closing CTA: direct checkout, same path as the homepage pricing section. */}
+      <aside className="mt-12 rounded-sm border border-line bg-navy p-6 text-white">
+        <p className="font-display text-xs font-bold uppercase tracking-wide text-yellow">
+          Numbers slipping? Fix that one thing.
+        </p>
+        <p className="mt-2 font-display text-lg font-bold">{product.name}</p>
+        <p className="mt-1 text-sm text-white/70">{product.tagline}</p>
+        <div className="mt-4 flex flex-wrap items-center gap-4">
+          <span className="font-display text-2xl font-extrabold text-yellow">
+            {product.priceLabel}
+          </span>
+          <span className="text-sm text-white/70">One-time. No subscription.</span>
+        </div>
+        <CheckoutButton className="mt-4 max-w-sm" />
+      </aside>
     </ResourcePage>
   );
 }
