@@ -281,6 +281,17 @@ export default function HowToPassAirBrakesPage() {
             narrating ahead of each event is what turns memorized numbers into a passed
             check.
           </p>
+          <p>
+            <strong className="text-navy">Taking Combination Vehicles too?</strong> That
+            test borrows these air brake numbers and adds its own sequence questions. See{" "}
+            <a
+              href="/resources/cdl-combination-vehicles/how-to-pass"
+              className="text-navy underline underline-offset-2"
+            >
+              how to pass the CDL Combination Vehicles test
+            </a>{" "}
+            for the coupling order and glad-hand rules.
+          </p>
         </div>
       </section>
 

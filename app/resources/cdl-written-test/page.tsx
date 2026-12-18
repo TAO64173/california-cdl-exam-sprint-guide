@@ -94,6 +94,16 @@ export default function WrittenTestPage() {
             </tbody>
           </table>
         </div>
+        <p className="mt-3 text-ink-muted">
+          Taking the Class A Combination Vehicles test? See{" "}
+          <a
+            href="/resources/cdl-combination-vehicles/how-to-pass"
+            className="text-navy underline underline-offset-2"
+          >
+            how to pass the CDL Combination Vehicles test
+          </a>{" "}
+          for the coupling and uncoupling order the questions follow.
+        </p>
       </section>
 
       <section>
