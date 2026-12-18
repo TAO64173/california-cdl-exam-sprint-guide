@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/cdl-air-brakes/cut-in-pressure",
     "/resources/cdl-air-brakes/low-air-warning",
     "/resources/cdl-air-brakes/leak-rate",
+    "/resources/cdl-combination-vehicles/how-to-pass",
   ];
 
   return [
