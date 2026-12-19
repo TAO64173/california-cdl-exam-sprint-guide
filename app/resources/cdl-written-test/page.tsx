@@ -95,6 +95,16 @@ export default function WrittenTestPage() {
           </table>
         </div>
         <p className="mt-3 text-ink-muted">
+          General Knowledge is the 50-question test every applicant takes — see{" "}
+          <a
+            href="/resources/cdl-general-knowledge/how-to-pass"
+            className="text-navy underline underline-offset-2"
+          >
+            how to pass the CDL General Knowledge test
+          </a>{" "}
+          for the numbers table and study order.
+        </p>
+        <p className="mt-3 text-ink-muted">
           Taking the Class A Combination Vehicles test? See{" "}
           <a
             href="/resources/cdl-combination-vehicles/how-to-pass"

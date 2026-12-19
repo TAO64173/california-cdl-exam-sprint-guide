@@ -361,7 +361,11 @@ export default function HowToPassCombinationVehiclesPage() {
           <li>
             <strong>Passed General Knowledge, Combination still ahead:</strong> read DL-650
             Section 6 once end-to-end, then study this page&apos;s tables; do not start with
-            random practice questions.
+            random practice questions. (Still working on General Knowledge? See{" "}
+            <a href="/resources/cdl-general-knowledge/how-to-pass" className={linkClass}>
+              how to pass the CDL General Knowledge test
+            </a>
+            .)
           </li>
           <li>
             <strong>Also shaky on Air Brakes numbers:</strong> fix the PSI numbers first (
