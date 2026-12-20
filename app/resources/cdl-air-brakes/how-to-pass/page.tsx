@@ -292,6 +292,17 @@ export default function HowToPassAirBrakesPage() {
             </a>{" "}
             for the coupling order and glad-hand rules.
           </p>
+          <p>
+            <strong className="text-navy">Still have the other tests ahead?</strong> Sequence
+            all three instead of shuffling them — see{" "}
+            <a
+              href="/resources/cdl-written-test/how-to-pass"
+              className="text-navy underline underline-offset-2"
+            >
+              how to pass the California CDL permit test: the 7-day study order
+            </a>
+            .
+          </p>
         </div>
       </section>
 

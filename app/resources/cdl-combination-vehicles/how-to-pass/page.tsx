@@ -382,6 +382,14 @@ export default function HowToPassCombinationVehiclesPage() {
             </a>{" "}
             for the spoken walk-around order.
           </li>
+          <li>
+            <strong>Still have the other tests ahead:</strong> sequence all three instead of
+            shuffling them —{" "}
+            <a href="/resources/cdl-written-test/how-to-pass" className={linkClass}>
+              how to pass the California CDL permit test: the 7-day study order
+            </a>
+            .
+          </li>
         </ul>
       </section>
 

@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/cdl-air-brakes/leak-rate",
     "/resources/cdl-combination-vehicles/how-to-pass",
     "/resources/cdl-general-knowledge/how-to-pass",
+    "/resources/cdl-written-test/how-to-pass",
   ];
 
   return [

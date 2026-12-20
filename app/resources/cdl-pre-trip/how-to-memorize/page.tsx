@@ -170,7 +170,9 @@ export default function HowToMemorizePreTripPage() {
           </li>
           <li>
             <strong>Low air warning</strong> — fan the brakes down; the warning must come on
-            before pressure drops below 55 PSI (the California figure).
+            before pressure drops below 55 PSI (the California figure). Confirm{" "}
+            <strong>both</strong> signals — the warning light <em>and</em> the buzzer — and
+            say both out loud; naming only one is a common way to lose this step.
           </li>
           <li>
             <strong>Spring brakes</strong> — keep fanning; the parking brake valves pop out

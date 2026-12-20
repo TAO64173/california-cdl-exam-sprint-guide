@@ -384,6 +384,14 @@ export default function HowToPassGeneralKnowledgePage() {
             </a>
             .
           </li>
+          <li>
+            <strong>Still have the other tests ahead:</strong> sequence all three instead of
+            shuffling them —{" "}
+            <a href="/resources/cdl-written-test/how-to-pass" className={linkClass}>
+              how to pass the California CDL permit test: the 7-day study order
+            </a>
+            .
+          </li>
         </ul>
       </section>
 

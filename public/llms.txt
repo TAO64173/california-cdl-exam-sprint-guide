@@ -1,0 +1,27 @@
+# California CDL Exam Sprint Guide
+
+> Unofficial study guide for the California CDL written tests, based on the California Commercial Driver Handbook (DL 650). The 12-page PDF sprint guide is $9.99; no pass guarantee.
+
+## Core pages
+
+- [CDL study guide ($9.99)](https://www.12345678901.xyz/resources/cdl-study-guide): Air Brakes, Pre-Trip Inspection, key numbers, and exam traps in one PDF.
+- [CDL written test overview](https://www.12345678901.xyz/resources/cdl-written-test): The written test subjects and how they fit together.
+- [How to pass the CDL permit test](https://www.12345678901.xyz/resources/cdl-written-test/how-to-pass): 7-day study order for all three knowledge tests, each test's failure mode, and the California numbers table.
+- [FAQ](https://www.12345678901.xyz/faq): Common questions about the guide and the exam.
+
+## Subject guides
+
+- [General Knowledge: how to pass](https://www.12345678901.xyz/resources/cdl-general-knowledge/how-to-pass)
+- [Air Brakes: how to pass](https://www.12345678901.xyz/resources/cdl-air-brakes/how-to-pass)
+- [Combination Vehicles: how to pass](https://www.12345678901.xyz/resources/cdl-combination-vehicles/how-to-pass)
+- [Pre-Trip Inspection](https://www.12345678901.xyz/resources/cdl-pre-trip)
+- [How to memorize the pre-trip inspection](https://www.12345678901.xyz/resources/cdl-pre-trip/how-to-memorize)
+
+## Key numbers
+
+- [Air brake PSI numbers](https://www.12345678901.xyz/resources/cdl-air-brakes/psi)
+- [Governor cut-out pressure](https://www.12345678901.xyz/resources/cdl-air-brakes/cut-out-pressure)
+- [Governor cut-in pressure](https://www.12345678901.xyz/resources/cdl-air-brakes/cut-in-pressure)
+- [Low air warning](https://www.12345678901.xyz/resources/cdl-air-brakes/low-air-warning)
+- [Air leak rate](https://www.12345678901.xyz/resources/cdl-air-brakes/leak-rate)
+- [Tailgating question](https://www.12345678901.xyz/resources/cdl-written-test/tailgating-question)

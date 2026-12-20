@@ -146,6 +146,16 @@ export default function WrittenTestPage() {
             .
           </li>
           <li>Practice the concepts, not just memorized answers.</li>
+          <li>
+            Study the three tests in failure-mode order — see{" "}
+            <a
+              href="/resources/cdl-written-test/how-to-pass"
+              className="text-navy underline underline-offset-2"
+            >
+              how to pass the California CDL permit test: the 7-day study order
+            </a>
+            .
+          </li>
         </ul>
       </section>
 
