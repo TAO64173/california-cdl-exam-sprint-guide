@@ -4,8 +4,6 @@ import QuickAnswer from "@/components/resources/QuickAnswer";
 import ProductCta from "@/components/resources/ProductCta";
 import RelatedLinks from "@/components/resources/RelatedLinks";
 import ResourceFaq from "@/components/resources/ResourceFaq";
-import JsonLd from "@/components/seo/JsonLd";
-import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "California CDL Written Test: Questions, Passing Score & Requirements",
@@ -20,19 +18,6 @@ const knowledgeTests = [
   { test: "Combination Vehicles", questions: "20", passing: "80% (16 correct)" },
 ];
 
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: `${site.url}/` },
-    {
-      "@type": "ListItem",
-      position: 2,
-      name: "California CDL Written Test",
-      item: `${site.url}/resources/cdl-written-test`,
-    },
-  ],
-};
 
 export default function WrittenTestPage() {
   return (
@@ -40,8 +25,10 @@ export default function WrittenTestPage() {
       title="California CDL Written Test"
       description="The California CDL written test — what's on it, how many questions, and the passing score."
       crumbs={[{ label: "Home", href: "/" }, { label: "California CDL Written Test" }]}
+      path="/resources/cdl-written-test"
+      dateModified="2026-12-21"
+      lastUpdatedLabel="December 2026"
     >
-      <JsonLd data={breadcrumbSchema} />
 
       <QuickAnswer
         question="What is the California CDL written test?"

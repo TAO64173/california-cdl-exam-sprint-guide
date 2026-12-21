@@ -23,6 +23,9 @@ export default function LowAirWarningPage() {
         { label: "Air Brakes", href: "/resources/cdl-air-brakes/psi" },
         { label: "Low Air Warning" },
       ]}
+      path="/resources/cdl-air-brakes/low-air-warning"
+      dateModified="2026-12-21"
+      lastUpdatedLabel="December 2026"
     >
       <QuickAnswer
         question="Is the CDL low air warning 55 or 60 PSI?"
@@ -77,6 +80,7 @@ export default function LowAirWarningPage() {
 
       <RelatedLinks
         links={[
+          { href: "/resources/cdl-written-test/how-to-pass", label: "How to Pass the California CDL Permit Test (All 3 Tests)" },
           { href: "/resources/cdl-written-test", label: "California CDL Written Test" },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },
           { href: "/resources/cdl-air-brakes/psi", label: "Air Brake PSI Numbers" },

@@ -5,7 +5,7 @@ import { product } from "@/content/product";
 import { assets } from "@/lib/assets";
 
 export const metadata: Metadata = {
-  title: "Preview",
+  title: { absolute: "California CDL Study Guide Preview: Real Pages From the Guide" },
   description:
     "Preview real pages from the California CDL Exam Sprint Guide — cover, key numbers, air brakes, and exam traps.",
   alternates: { canonical: "/preview" },

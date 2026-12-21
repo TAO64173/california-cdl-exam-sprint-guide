@@ -23,6 +23,9 @@ export default function CutInPage() {
         { label: "Air Brakes", href: "/resources/cdl-air-brakes/psi" },
         { label: "Cut-In Pressure" },
       ]}
+      path="/resources/cdl-air-brakes/cut-in-pressure"
+      dateModified="2026-12-21"
+      lastUpdatedLabel="December 2026"
     >
       <QuickAnswer question="What is the air brake cut-in pressure?" source="California Commercial Driver Handbook (DL-650)">
         <p>
@@ -59,6 +62,7 @@ export default function CutInPage() {
 
       <RelatedLinks
         links={[
+          { href: "/resources/cdl-written-test/how-to-pass", label: "How to Pass the California CDL Permit Test (All 3 Tests)" },
           { href: "/resources/cdl-written-test", label: "California CDL Written Test" },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },
           { href: "/resources/cdl-air-brakes/psi", label: "Air Brake PSI Numbers" },

@@ -22,6 +22,9 @@ export default function TailgatingQuestionPage() {
         { label: "CDL Written Test", href: "/resources/cdl-written-test" },
         { label: "The Tailgating Question" },
       ]}
+      path="/resources/cdl-written-test/tailgating-question"
+      dateModified="2026-12-21"
+      lastUpdatedLabel="December 2026"
     >
       <QuickAnswer
         question="What should you do when you are being tailgated?"
@@ -110,6 +113,7 @@ export default function TailgatingQuestionPage() {
 
       <RelatedLinks
         links={[
+          { href: "/resources/cdl-written-test/how-to-pass", label: "How to Pass the California CDL Permit Test (All 3 Tests)" },
           { href: "/resources/cdl-written-test", label: "California CDL Written Test" },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },
           { href: "/resources/cdl-pre-trip", label: "California CDL Pre-Trip Inspection" },

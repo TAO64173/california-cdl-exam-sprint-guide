@@ -27,7 +27,7 @@ export default function PsiPage() {
       description="All the air brake PSI numbers for the California CDL test, in one table."
       crumbs={[{ label: "Home", href: "/" }, { label: "Air Brake PSI Numbers" }]}
       path="/resources/cdl-air-brakes/psi"
-      dateModified="2026-12-17"
+      dateModified="2026-12-21"
       lastUpdatedLabel="December 2026"
     >
       <QuickAnswer question="What are the air brake PSI numbers for the CDL test?" source="California Commercial Driver Handbook (DL-650)">
@@ -121,6 +121,7 @@ export default function PsiPage() {
 
       <RelatedLinks
         links={[
+          { href: "/resources/cdl-written-test/how-to-pass", label: "How to Pass the California CDL Permit Test (All 3 Tests)" },
           { href: "/resources/cdl-air-brakes/how-to-pass", label: "How to Pass the CDL Air Brakes Test" },
           { href: "/resources/cdl-written-test", label: "California CDL Written Test" },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },

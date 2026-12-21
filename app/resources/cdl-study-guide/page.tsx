@@ -4,8 +4,29 @@ import QuickAnswer from "@/components/resources/QuickAnswer";
 import RelatedLinks from "@/components/resources/RelatedLinks";
 import ResourceFaq from "@/components/resources/ResourceFaq";
 import CheckoutButton from "@/components/product/CheckoutButton";
+import JsonLd from "@/components/seo/JsonLd";
+import { assets } from "@/lib/assets";
+import { site } from "@/lib/site";
 import { product } from "@/content/product";
 import { airBrakeFacts } from "@/content/resources/air-brakes";
+
+// Product structured data mirrors content/product.ts (single source of truth
+// for price/currency). No AggregateRating: there are no verified reviews.
+const productSchema = {
+  "@context": "https://schema.org",
+  "@type": "Product",
+  name: product.name,
+  description: product.longDescription,
+  image: `${site.url}${assets.cover.src}`,
+  brand: { "@type": "Brand", name: product.name },
+  offers: {
+    "@type": "Offer",
+    price: product.price,
+    priceCurrency: product.currency,
+    availability: "https://schema.org/InStock",
+    url: `${site.url}/resources/cdl-study-guide`,
+  },
+};
 
 export const metadata: Metadata = {
   title: "California CDL Study Guide: What to Study & How to Prepare",
@@ -147,9 +168,10 @@ export default function StudyGuidePage() {
       description="How to study for the California CDL test — the high-frequency topics, the numbers to memorize, and a focused last-minute review approach."
       crumbs={[{ label: "Home", href: "/" }, { label: "California CDL Study Guide" }]}
       path="/resources/cdl-study-guide"
-      dateModified="2026-12-17"
+      dateModified="2026-12-21"
       lastUpdatedLabel="December 2026"
     >
+      <JsonLd data={productSchema} />
       {/* Decision zone: who this is for, what gap it fills, price, direct checkout. */}
       <section className="rounded-sm border border-line bg-navy p-6 text-white">
         <p className="font-display text-xs font-bold uppercase tracking-wide text-yellow">
@@ -427,6 +449,7 @@ export default function StudyGuidePage() {
 
       <RelatedLinks
         links={[
+          { href: "/resources/cdl-written-test/how-to-pass", label: "How to Pass the California CDL Permit Test (All 3 Tests)" },
           { href: "/resources/cdl-written-test", label: "California CDL Written Test" },
           { href: "/resources/cdl-written-test/tailgating-question", label: "The Tailgating Question, Explained" },
           { href: "/resources/cdl-pre-trip", label: "California CDL Pre-Trip Inspection" },

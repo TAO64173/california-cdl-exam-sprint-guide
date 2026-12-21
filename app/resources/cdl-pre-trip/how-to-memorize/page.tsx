@@ -66,7 +66,7 @@ export default function HowToMemorizePreTripPage() {
         { label: "How to Memorize It" },
       ]}
       path="/resources/cdl-pre-trip/how-to-memorize"
-      dateModified="2026-12-17"
+      dateModified="2026-12-21"
       lastUpdatedLabel="December 2026"
     >
       <JsonLd data={howToSchema} />
@@ -217,6 +217,7 @@ export default function HowToMemorizePreTripPage() {
 
       <RelatedLinks
         links={[
+          { href: "/resources/cdl-written-test/how-to-pass", label: "How to Pass the California CDL Permit Test (All 3 Tests)" },
           { href: "/resources/cdl-pre-trip", label: "CDL Pre-Trip Inspection: The Complete Walkthrough" },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },
           { href: "/resources/cdl-air-brakes/psi", label: "Air Brake PSI Numbers" },

@@ -4,8 +4,6 @@ import QuickAnswer from "@/components/resources/QuickAnswer";
 import ProductCta from "@/components/resources/ProductCta";
 import RelatedLinks from "@/components/resources/RelatedLinks";
 import ResourceFaq from "@/components/resources/ResourceFaq";
-import JsonLd from "@/components/seo/JsonLd";
-import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "California CDL Pre-Trip Inspection: What to Check & What to Say",
@@ -14,19 +12,6 @@ export const metadata: Metadata = {
   alternates: { canonical: "/resources/cdl-pre-trip" },
 };
 
-const breadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: `${site.url}/` },
-    {
-      "@type": "ListItem",
-      position: 2,
-      name: "California CDL Pre-Trip Inspection",
-      item: `${site.url}/resources/cdl-pre-trip`,
-    },
-  ],
-};
 
 const inspectionAreas = [
   "Engine compartment",
@@ -53,8 +38,10 @@ export default function PreTripPage() {
       title="California CDL Pre-Trip Inspection"
       description="How the California CDL pre-trip (vehicle) inspection works — what to check, how it's scored, and what to say to the examiner."
       crumbs={[{ label: "Home", href: "/" }, { label: "California CDL Pre-Trip Inspection" }]}
+      path="/resources/cdl-pre-trip"
+      dateModified="2026-12-21"
+      lastUpdatedLabel="December 2026"
     >
-      <JsonLd data={breadcrumbSchema} />
 
       <QuickAnswer
         question="What is the California CDL pre-trip inspection?"
@@ -185,6 +172,7 @@ export default function PreTripPage() {
 
       <RelatedLinks
         links={[
+          { href: "/resources/cdl-written-test/how-to-pass", label: "How to Pass the California CDL Permit Test (All 3 Tests)" },
           { href: "/resources/cdl-pre-trip/how-to-memorize", label: "How to Memorize the Pre-Trip" },
           { href: "/resources/cdl-written-test", label: "California CDL Written Test" },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },
