@@ -114,7 +114,8 @@ export default function PsiPage() {
           </p>
           <p>
             <strong className="text-navy">Spring brakes (about 20–45 PSI):</strong> the parking/emergency
-            brakes pop out and lock automatically.
+            brakes pop out and lock automatically.{" "}
+            <a href="/resources/cdl-air-brakes/spring-brakes" className="text-navy underline underline-offset-2">When do spring brakes come on? →</a>
           </p>
         </div>
       </section>
@@ -129,6 +130,7 @@ export default function PsiPage() {
           { href: "/resources/cdl-air-brakes/cut-in-pressure", label: "Cut-In Pressure (100 PSI)" },
           { href: "/resources/cdl-air-brakes/low-air-warning", label: "Low Air Warning (55 PSI)" },
           { href: "/resources/cdl-air-brakes/leak-rate", label: "Air Brake Leak Rate" },
+          { href: "/resources/cdl-air-brakes/spring-brakes", label: "When Do Spring Brakes Come On? (20–45 PSI)" },
         ]}
       />
 

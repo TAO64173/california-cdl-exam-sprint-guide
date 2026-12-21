@@ -87,6 +87,7 @@ export default function LowAirWarningPage() {
           { href: "/resources/cdl-air-brakes/cut-out-pressure", label: "Cut-Out Pressure (125 PSI)" },
           { href: "/resources/cdl-air-brakes/cut-in-pressure", label: "Cut-In Pressure (100 PSI)" },
           { href: "/resources/cdl-air-brakes/leak-rate", label: "Air Brake Leak Rate" },
+          { href: "/resources/cdl-air-brakes/spring-brakes", label: "When Do Spring Brakes Come On? (20–45 PSI)" },
         ]}
       />
 

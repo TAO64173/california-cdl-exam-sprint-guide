@@ -326,6 +326,7 @@ export default function HowToPassAirBrakesPage() {
           { href: "/resources/cdl-air-brakes/cut-out-pressure", label: "Cut-Out Pressure (125 PSI)" },
           { href: "/resources/cdl-air-brakes/cut-in-pressure", label: "Cut-In Pressure (100 PSI)" },
           { href: "/resources/cdl-air-brakes/low-air-warning", label: "Low Air Warning (55 PSI)" },
+          { href: "/resources/cdl-air-brakes/spring-brakes", label: "When Do Spring Brakes Come On? (20–45 PSI)" },
           { href: "/resources/cdl-air-brakes/leak-rate", label: "Air Brake Leak Rate" },
           { href: "/resources/cdl-pre-trip/how-to-memorize", label: "How to Memorize the Pre-Trip" },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },

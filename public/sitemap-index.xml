@@ -102,4 +102,10 @@
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
+<url>
+<loc>https://www.12345678901.xyz/resources/cdl-air-brakes/spring-brakes</loc>
+<lastmod>2026-12-21T03:40:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
 </urlset>
