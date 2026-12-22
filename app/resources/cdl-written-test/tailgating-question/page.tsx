@@ -117,6 +117,10 @@ export default function TailgatingQuestionPage() {
           { href: "/resources/cdl-written-test", label: "California CDL Written Test" },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },
           { href: "/resources/cdl-pre-trip", label: "California CDL Pre-Trip Inspection" },
+          {
+            href: "/resources/cdl-general-knowledge/warning-triangles",
+            label: "Warning Triangles: 10, 100, 200 Feet — and When That Answer Is Wrong",
+          },
           { href: "/resources/cdl-air-brakes/psi", label: "Air Brake PSI Numbers" },
         ]}
       />

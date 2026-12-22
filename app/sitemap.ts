@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/cdl-general-knowledge/how-to-pass",
     "/resources/cdl-written-test/how-to-pass",
     "/resources/cdl-air-brakes/spring-brakes",
+    "/resources/cdl-general-knowledge/warning-triangles",
   ];
 
   return [

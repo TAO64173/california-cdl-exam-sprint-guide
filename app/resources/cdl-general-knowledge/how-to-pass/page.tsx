@@ -21,7 +21,7 @@ const numbersTable = [
   },
   {
     number: "Warning triangles",
-    rule: "10 ft, 100 ft and 200 ft behind the vehicle (divided / one-way highway placement)",
+    rule: "10 ft, 100 ft and 200 ft behind the vehicle on divided / one-way highways; on two-way roads, 10 ft at a corner plus 100 ft ahead and behind (see warning triangles placement)",
   },
   {
     number: "Railroad crossing stop",
@@ -417,6 +417,10 @@ export default function HowToPassGeneralKnowledgePage() {
             href: "/resources/cdl-written-test/tailgating-question",
             label: "The Tailgating Question, Explained",
           },
+          {
+            href: "/resources/cdl-general-knowledge/warning-triangles",
+            label: "Warning Triangles: 10, 100, 200 Feet — and When That Answer Is Wrong",
+          },
           { href: "/resources/cdl-air-brakes/psi", label: "Air Brake PSI Numbers" },
           {
             href: "/resources/cdl-combination-vehicles/how-to-pass",
@@ -441,7 +445,7 @@ export default function HowToPassGeneralKnowledgePage() {
           {
             question: "Where do you place warning triangles on the CDL test?",
             answer:
-              "On a divided or one-way highway, at 10 feet, 100 feet and 200 feet behind the vehicle.",
+              "On a divided or one-way highway, at 10 feet, 100 feet and 200 feet behind the vehicle. On a two-lane two-way road the pattern changes: one within 10 feet of a corner, one about 100 feet behind and one about 100 feet ahead.",
           },
           {
             question: "What is the minimum tire tread depth for a CDL vehicle?",
