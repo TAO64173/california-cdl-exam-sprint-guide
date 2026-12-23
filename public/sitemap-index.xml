@@ -114,4 +114,10 @@
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
+<url>
+<loc>https://www.12345678901.xyz/resources/cdl-general-knowledge/cargo-tie-downs</loc>
+<lastmod>2026-12-23T02:15:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
 </urlset>

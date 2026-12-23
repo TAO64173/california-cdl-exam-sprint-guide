@@ -193,6 +193,7 @@ export default function WarningTrianglesPage() {
         links={[
           { href: "/resources/cdl-written-test/how-to-pass", label: "How to Pass the California CDL Permit Test (All 3 Tests)" },
           { href: "/resources/cdl-general-knowledge/how-to-pass", label: "How to Pass the CDL General Knowledge Test" },
+          { href: "/resources/cdl-general-knowledge/cargo-tie-downs", label: "CDL Cargo Tie-Downs: How Many Do You Need?" },
           { href: "/resources/cdl-written-test/tailgating-question", label: "The Tailgating Question, Explained" },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },
         ]}

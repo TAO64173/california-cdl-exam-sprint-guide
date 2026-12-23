@@ -325,7 +325,11 @@ export default function HowToPassGeneralKnowledgePage() {
           </li>
           <li>
             <strong>One tie-down on a short load</strong> — the minimum is 2 tie-downs no
-            matter how short the cargo is.
+            matter how short the cargo is. The length-by-length count is in{" "}
+            <a href="/resources/cdl-general-knowledge/cargo-tie-downs" className="text-navy underline underline-offset-2">
+              how many tie-downs does CDL cargo need
+            </a>
+            .
           </li>
           <li>
             <strong>Braking in the curve</strong> — slow to a safe speed <em>before</em>{" "}
@@ -420,6 +424,10 @@ export default function HowToPassGeneralKnowledgePage() {
           {
             href: "/resources/cdl-general-knowledge/warning-triangles",
             label: "Warning Triangles: 10, 100, 200 Feet — and When That Answer Is Wrong",
+          },
+          {
+            href: "/resources/cdl-general-knowledge/cargo-tie-downs",
+            label: "CDL Cargo Tie-Downs: How Many Do You Need?",
           },
           { href: "/resources/cdl-air-brakes/psi", label: "Air Brake PSI Numbers" },
           {

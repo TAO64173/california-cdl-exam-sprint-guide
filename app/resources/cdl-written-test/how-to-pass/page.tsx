@@ -399,6 +399,10 @@ export default function HowToPassPermitTestPage() {
             href: "/resources/cdl-general-knowledge/warning-triangles",
             label: "Warning Triangles: 10, 100, 200 Feet — and When That Answer Is Wrong",
           },
+          {
+            href: "/resources/cdl-general-knowledge/cargo-tie-downs",
+            label: "CDL Cargo Tie-Downs: How Many Do You Need?",
+          },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },
         ]}
       />
