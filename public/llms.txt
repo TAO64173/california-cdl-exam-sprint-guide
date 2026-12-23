@@ -4,9 +4,11 @@
 
 ## Core pages
 
+- [Home](https://www.12345678901.xyz/): California CDL Exam Sprint Guide overview.
 - [CDL study guide ($9.99)](https://www.12345678901.xyz/resources/cdl-study-guide): Air Brakes, Pre-Trip Inspection, key numbers, and exam traps in one PDF.
 - [CDL written test overview](https://www.12345678901.xyz/resources/cdl-written-test): The written test subjects and how they fit together.
 - [How to pass the CDL permit test](https://www.12345678901.xyz/resources/cdl-written-test/how-to-pass): 7-day study order for all three knowledge tests, each test's failure mode, and the California numbers table.
+- [California CDL Study Guide Preview: Real Pages From the Guide](https://www.12345678901.xyz/preview): Real pages from the guide — cover, Key Numbers, Air Brakes, and Exam Traps.
 - [FAQ](https://www.12345678901.xyz/faq): Common questions about the guide and the exam.
 
 ## Subject guides
@@ -25,3 +27,6 @@
 - [Low air warning](https://www.12345678901.xyz/resources/cdl-air-brakes/low-air-warning)
 - [Air leak rate](https://www.12345678901.xyz/resources/cdl-air-brakes/leak-rate)
 - [Tailgating question](https://www.12345678901.xyz/resources/cdl-written-test/tailgating-question)
+- [When do spring brakes come on? 20–45 PSI](https://www.12345678901.xyz/resources/cdl-air-brakes/spring-brakes): Spring brakes apply automatically between 20 and 45 PSI; warning first, spring brakes after.
+- [Warning triangles: 10, 100, 200 ft](https://www.12345678901.xyz/resources/cdl-general-knowledge/warning-triangles): Triangle placement by road type — divided, two-way, and hill/curve rules.
+- [How many cargo tie-downs?](https://www.12345678901.xyz/resources/cdl-general-knowledge/cargo-tie-downs): Tie-down count by cargo length, DL 650 test rules vs federal roadside rules.
