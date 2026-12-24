@@ -168,7 +168,7 @@ export default function StudyGuidePage() {
       description="How to study for the California CDL test — the high-frequency topics, the numbers to memorize, and a focused last-minute review approach."
       crumbs={[{ label: "Home", href: "/" }, { label: "California CDL Study Guide" }]}
       path="/resources/cdl-study-guide"
-      dateModified="2026-12-21"
+      dateModified="2026-12-24"
       lastUpdatedLabel="December 2026"
     >
       <JsonLd data={productSchema} />
@@ -208,7 +208,8 @@ export default function StudyGuidePage() {
         <CheckoutButton className="mt-4 max-w-sm" />
         <p className="mt-3 text-xs text-white/60">
           Instant PDF access after payment. Independent study aid — not affiliated with the
-          California DMV, and no guide can guarantee a pass.
+          California DMV, not real DMV exam questions, and not ELDT training. No guide can
+          guarantee a pass.
         </p>
       </section>
 
@@ -445,6 +446,31 @@ export default function StudyGuidePage() {
             DL-650 handbook remains the official source.
           </li>
         </ul>
+        <h3 className="mt-6 font-display text-base font-bold text-navy">
+          What This Guide Is Not
+        </h3>
+        <ul className="mt-3 list-disc space-y-2 pl-6 text-ink-muted">
+          <li>
+            <strong className="text-ink">Not real exam questions.</strong> It contains no DMV
+            test questions and is not a question bank — it teaches the numbers, sequences, and
+            wording traps behind the questions, drawn from the DL-650 handbook.
+          </li>
+          <li>
+            <strong className="text-ink">Not ELDT training.</strong> Buying or reading this
+            guide does not satisfy the federal Entry-Level Driver Training (ELDT) requirement,
+            which must be completed with a provider listed on the FMCSA Training Provider
+            Registry before the skills test.
+          </li>
+          <li>
+            <strong className="text-ink">Not a pass guarantee.</strong> It is a 12-page final
+            review for the written tests, not a substitute for studying the handbook or for
+            behind-the-wheel training.
+          </li>
+          <li>
+            <strong className="text-ink">Not a DMV product.</strong> It is an independent study
+            aid, not affiliated with, endorsed by, or sponsored by the California DMV.
+          </li>
+        </ul>
       </section>
 
       <RelatedLinks
@@ -488,12 +514,22 @@ export default function StudyGuidePage() {
           {
             question: "What is the California CDL Exam Sprint Guide?",
             answer:
-              "It's a 12-page PDF built for last-minute review. It concentrates the key numbers, air brake rules, pre-trip checkpoints, and exam traps in one place.",
+              "It is a 12-page PDF built for last-minute review of the California CDL written tests, priced at $9.99 one-time with no subscription. It concentrates the key numbers (PSI, feet, inches, percentages), the air brake pressure sequence, pre-trip inspection checkpoints, and common wording traps in one printable file. It fits candidates whose test is days away or who are retaking a failed section; it is not a replacement for the DL-650 handbook.",
           },
           {
             question: "How do I get the guide after paying?",
             answer:
-              "Payment is a one-time $9.99 with no subscription. After checkout, enter the email you paid with on the access page to download the PDF instantly.",
+              "You get instant PDF access after payment. Checkout is a one-time $9.99 charge — no subscription, no auto-renewal, and nothing to cancel later. After paying, enter the same email you used at checkout on the access page to download the PDF, then save or print it; the copy you bought stays yours. If access or the download fails, contact us and we will fix the delivery or replace the file.",
+          },
+          {
+            question: "Does this guide contain real DMV exam questions?",
+            answer:
+              "No. The guide contains no real DMV exam questions and is not a question bank, so it cannot show you the exact questions on your test. What it does is concentrate the figures, sequences, and wording traps the questions are built from — for example 125 PSI cut-out, 100 PSI cut-in, and California's 55 PSI low-air warning rule — all aligned with the DL-650 handbook, which remains the official source.",
+          },
+          {
+            question: "Does buying this guide satisfy the ELDT requirement?",
+            answer:
+              "No. This guide is an independent study aid for the written tests only; it is not Entry-Level Driver Training and does not satisfy the federal ELDT requirement. ELDT theory and behind-the-wheel training must be completed with a provider listed on the FMCSA Training Provider Registry before you can take the skills test. Use this guide to prepare for the permit knowledge tests, and complete ELDT separately through a registered provider.",
           },
         ]}
       />
