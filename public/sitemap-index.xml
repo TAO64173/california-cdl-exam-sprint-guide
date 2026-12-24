@@ -120,4 +120,10 @@
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
+<url>
+<loc>https://www.12345678901.xyz/resources/cdl-combination-vehicles/rearward-amplification</loc>
+<lastmod>2026-12-24T02:00:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
 </urlset>

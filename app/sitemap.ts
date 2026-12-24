@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/cdl-air-brakes/spring-brakes",
     "/resources/cdl-general-knowledge/warning-triangles",
     "/resources/cdl-general-knowledge/cargo-tie-downs",
+    "/resources/cdl-combination-vehicles/rearward-amplification",
   ];
 
   return [

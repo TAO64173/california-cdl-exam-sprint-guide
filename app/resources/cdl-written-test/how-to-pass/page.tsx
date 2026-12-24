@@ -332,7 +332,15 @@ export default function HowToPassPermitTestPage() {
           <a href="/resources/cdl-combination-vehicles/how-to-pass" className={linkClass}>
             How to pass the CDL Combination Vehicles test: coupling order and glad hands
           </a>{" "}
-          groups the steps into five blocks you can recite.
+          groups the steps into five blocks you can recite. The concept questions that sit
+          beside the sequence — why the last trailer rolls first — are in{" "}
+          <a
+            href="/resources/cdl-combination-vehicles/rearward-amplification"
+            className={linkClass}
+          >
+            rearward amplification and crack-the-whip explained
+          </a>
+          .
         </p>
       </section>
 
@@ -402,6 +410,10 @@ export default function HowToPassPermitTestPage() {
           {
             href: "/resources/cdl-general-knowledge/cargo-tie-downs",
             label: "CDL Cargo Tie-Downs: How Many Do You Need?",
+          },
+          {
+            href: "/resources/cdl-combination-vehicles/rearward-amplification",
+            label: "Rearward Amplification & Crack-the-Whip: Why the Last Trailer Rolls First",
           },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },
         ]}

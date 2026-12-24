@@ -368,6 +368,17 @@ export default function HowToPassCombinationVehiclesPage() {
             .)
           </li>
           <li>
+            <strong>Concepts, not order, are your weak spot:</strong> rearward amplification,
+            crack-the-whip, offtracking and jackknife are compared in{" "}
+            <a
+              href="/resources/cdl-combination-vehicles/rearward-amplification"
+              className={linkClass}
+            >
+              rearward amplification and crack-the-whip: why the last trailer rolls first
+            </a>
+            .
+          </li>
+          <li>
             <strong>Also shaky on Air Brakes numbers:</strong> fix the PSI numbers first (
             <a href="/resources/cdl-air-brakes/how-to-pass" className={linkClass}>
               how to pass the CDL Air Brakes test: numbers + test sequence
@@ -410,6 +421,10 @@ export default function HowToPassCombinationVehiclesPage() {
 
       <RelatedLinks
         links={[
+          {
+            href: "/resources/cdl-combination-vehicles/rearward-amplification",
+            label: "Rearward Amplification & Crack-the-Whip: Why the Last Trailer Rolls First",
+          },
           { href: "/resources/cdl-written-test", label: "California CDL Written Test Overview" },
           {
             href: "/resources/cdl-air-brakes/how-to-pass",
