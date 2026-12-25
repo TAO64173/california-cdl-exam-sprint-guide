@@ -25,7 +25,7 @@ const numbersTable = [
   },
   {
     number: "Railroad crossing stop",
-    rule: "Required vehicles stop 15–50 ft from the nearest rail",
+    rule: "Required vehicles stop 15–50 ft from the nearest rail (see railroad crossing rules: who must stop, who slows)",
   },
   {
     number: "Tire tread depth",
@@ -428,6 +428,10 @@ export default function HowToPassGeneralKnowledgePage() {
           {
             href: "/resources/cdl-general-knowledge/cargo-tie-downs",
             label: "CDL Cargo Tie-Downs: How Many Do You Need?",
+          },
+          {
+            href: "/resources/cdl-general-knowledge/railroad-crossing",
+            label: "CDL Railroad Crossing Rules: Stop 15–50 Feet — Who Must Stop",
           },
           { href: "/resources/cdl-air-brakes/psi", label: "Air Brake PSI Numbers" },
           {

@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/cdl-general-knowledge/warning-triangles",
     "/resources/cdl-general-knowledge/cargo-tie-downs",
     "/resources/cdl-combination-vehicles/rearward-amplification",
+    "/resources/cdl-general-knowledge/railroad-crossing",
   ];
 
   return [

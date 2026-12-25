@@ -408,6 +408,10 @@ export default function HowToPassPermitTestPage() {
             label: "Warning Triangles: 10, 100, 200 Feet — and When That Answer Is Wrong",
           },
           {
+            href: "/resources/cdl-general-knowledge/railroad-crossing",
+            label: "CDL Railroad Crossing Rules: Stop 15–50 Feet — Who Must Stop",
+          },
+          {
             href: "/resources/cdl-general-knowledge/cargo-tie-downs",
             label: "CDL Cargo Tie-Downs: How Many Do You Need?",
           },
