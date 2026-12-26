@@ -412,6 +412,10 @@ export default function HowToPassPermitTestPage() {
             label: "CDL Railroad Crossing Rules: Stop 15–50 Feet — Who Must Stop",
           },
           {
+            href: "/resources/cdl-air-brakes/abs",
+            label: "CDL ABS Rules: It Does Not Shorten Stopping Distance",
+          },
+          {
             href: "/resources/cdl-general-knowledge/cargo-tie-downs",
             label: "CDL Cargo Tie-Downs: How Many Do You Need?",
           },

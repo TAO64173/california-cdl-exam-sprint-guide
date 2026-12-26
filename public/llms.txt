@@ -32,3 +32,4 @@
 - [How many cargo tie-downs?](https://www.12345678901.xyz/resources/cdl-general-knowledge/cargo-tie-downs): Tie-down count by cargo length, DL 650 test rules vs federal roadside rules.
 - [Rearward amplification & crack-the-whip](https://www.12345678901.xyz/resources/cdl-combination-vehicles/rearward-amplification): Why the last trailer rolls first — 2.0 vs 3.5, rig ranking, offtracking vs jackknife (DL-650 6.1).
 - [CDL railroad crossing rules: stop 15–50 feet](https://www.12345678901.xyz/resources/cdl-general-knowledge/railroad-crossing): Who must stop vs who slows, four-step crossing, clearing times, low-clearance trailers (DL-650 Section 2).
+- [CDL ABS rules: control, not a shorter stop](https://www.12345678901.xyz/resources/cdl-air-brakes/abs): ABS does not necessarily shorten stopping distance; yellow malfunction lamp locations, bulb check, required-equipment dates (DL-650 2.18/6.3).

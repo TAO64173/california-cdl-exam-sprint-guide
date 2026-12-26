@@ -132,4 +132,10 @@
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
+<url>
+<loc>https://www.12345678901.xyz/resources/cdl-air-brakes/abs</loc>
+<lastmod>2026-12-26T01:50:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
 </urlset>
