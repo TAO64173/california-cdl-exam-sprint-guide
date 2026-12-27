@@ -23,6 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/cdl-combination-vehicles/rearward-amplification",
     "/resources/cdl-general-knowledge/railroad-crossing",
     "/resources/cdl-air-brakes/abs",
+    "/resources/cdl-general-knowledge/stopping-distance",
   ];
 
   return [

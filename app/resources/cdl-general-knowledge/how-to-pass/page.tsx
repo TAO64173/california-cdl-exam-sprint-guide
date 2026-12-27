@@ -433,6 +433,10 @@ export default function HowToPassGeneralKnowledgePage() {
             href: "/resources/cdl-general-knowledge/railroad-crossing",
             label: "CDL Railroad Crossing Rules: Stop 15–50 Feet — Who Must Stop",
           },
+          {
+            href: "/resources/cdl-general-knowledge/stopping-distance",
+            label: "CDL Stopping Distance at 55 MPH: 142 + 61 + 216 = 419 Feet",
+          },
           { href: "/resources/cdl-air-brakes/psi", label: "Air Brake PSI Numbers" },
           {
             href: "/resources/cdl-combination-vehicles/how-to-pass",

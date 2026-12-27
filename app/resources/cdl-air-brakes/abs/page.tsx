@@ -210,7 +210,15 @@ export default function AbsPage() {
               You answered &ldquo;ABS shortens stopping distance&rdquo;:
             </strong>{" "}
             not necessarily — it preserves control and steering under hard braking; stopping
-            distance still depends on speed, weight and road surface.
+            distance still depends on speed, weight and road surface. The four parts that make up
+            that distance are in{" "}
+            <a
+              href="/resources/cdl-general-knowledge/stopping-distance"
+              className="text-navy underline underline-offset-2"
+            >
+              CDL stopping distance at 55 mph: 142 + 61 + 216 = 419 feet
+            </a>
+            .
           </li>
           <li>
             <strong className="text-navy">The trailer&apos;s yellow lamp is on steady:</strong>{" "}
