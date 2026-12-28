@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/cdl-general-knowledge/railroad-crossing",
     "/resources/cdl-air-brakes/abs",
     "/resources/cdl-general-knowledge/stopping-distance",
+    "/resources/cdl-combination-vehicles/right-turn",
   ];
 
   return [

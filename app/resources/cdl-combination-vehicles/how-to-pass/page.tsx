@@ -425,6 +425,10 @@ export default function HowToPassCombinationVehiclesPage() {
             href: "/resources/cdl-combination-vehicles/rearward-amplification",
             label: "Rearward Amplification & Crack-the-Whip: Why the Last Trailer Rolls First",
           },
+          {
+            href: "/resources/cdl-combination-vehicles/right-turn",
+            label: "CDL Right Turn: Button Hook, Not Jug Handle",
+          },
           { href: "/resources/cdl-written-test", label: "California CDL Written Test Overview" },
           {
             href: "/resources/cdl-air-brakes/how-to-pass",

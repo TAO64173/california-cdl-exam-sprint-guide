@@ -194,7 +194,14 @@ export default function RearwardAmplificationPage() {
           so other drivers cannot pass you on the right. If you cannot finish the turn without
           entering another lane,{" "}
           <strong className="text-navy">turn wide as you complete the turn</strong>, not at the
-          start.
+          start. The full steering shape — button hook, not jug handle — is in{" "}
+          <a
+            href="/resources/cdl-combination-vehicles/right-turn"
+            className="text-navy underline underline-offset-2"
+          >
+            the CDL right turn: wide at the end, not at the start
+          </a>
+          .
         </p>
         <p className="mt-3 text-ink-muted">
           Memory hook for the trio:{" "}
