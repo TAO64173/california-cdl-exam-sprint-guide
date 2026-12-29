@@ -437,6 +437,10 @@ export default function HowToPassGeneralKnowledgePage() {
             href: "/resources/cdl-general-knowledge/stopping-distance",
             label: "CDL Stopping Distance at 55 MPH: 142 + 61 + 216 = 419 Feet",
           },
+          {
+            href: "/resources/cdl-general-knowledge/downgrade-braking",
+            label: "CDL Downgrade Braking: Snub Braking and the 5 mph Rule",
+          },
           { href: "/resources/cdl-air-brakes/psi", label: "Air Brake PSI Numbers" },
           {
             href: "/resources/cdl-combination-vehicles/how-to-pass",

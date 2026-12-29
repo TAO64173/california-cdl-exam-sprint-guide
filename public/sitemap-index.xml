@@ -150,4 +150,10 @@
 <changefreq>weekly</changefreq>
 <priority>0.6</priority>
 </url>
+<url>
+<loc>https://www.12345678901.xyz/resources/cdl-general-knowledge/downgrade-braking</loc>
+<lastmod>2026-12-29T04:10:00.000Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.6</priority>
+</url>
 </urlset>
