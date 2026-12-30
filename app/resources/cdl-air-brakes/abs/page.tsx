@@ -278,6 +278,7 @@ export default function AbsPage() {
           { href: "/resources/cdl-air-brakes/how-to-pass", label: "How to Pass the CDL Air Brakes Test" },
           { href: "/resources/cdl-air-brakes/spring-brakes", label: "When Do Spring Brakes Come On? 20–45 PSI" },
           { href: "/resources/cdl-combination-vehicles/rearward-amplification", label: "Rearward Amplification and the Crack-the-Whip Effect" },
+          { href: "/resources/cdl-general-knowledge/skid-control", label: "CDL Skid Control: Two Skids, Opposite Cures" },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },
         ]}
       />

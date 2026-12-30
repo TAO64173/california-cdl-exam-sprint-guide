@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/cdl-general-knowledge/stopping-distance",
     "/resources/cdl-combination-vehicles/right-turn",
     "/resources/cdl-general-knowledge/downgrade-braking",
+    "/resources/cdl-general-knowledge/skid-control",
   ];
 
   return [

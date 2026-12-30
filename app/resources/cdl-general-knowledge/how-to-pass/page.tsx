@@ -441,6 +441,10 @@ export default function HowToPassGeneralKnowledgePage() {
             href: "/resources/cdl-general-knowledge/downgrade-braking",
             label: "CDL Downgrade Braking: Snub Braking and the 5 mph Rule",
           },
+          {
+            href: "/resources/cdl-general-knowledge/skid-control",
+            label: "CDL Skid Control: Drive-Wheel vs Front-Wheel Skids, Hydroplaning at 30 mph",
+          },
           { href: "/resources/cdl-air-brakes/psi", label: "Air Brake PSI Numbers" },
           {
             href: "/resources/cdl-combination-vehicles/how-to-pass",
