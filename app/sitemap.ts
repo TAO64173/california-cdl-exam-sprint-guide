@@ -27,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/cdl-combination-vehicles/right-turn",
     "/resources/cdl-general-knowledge/downgrade-braking",
     "/resources/cdl-general-knowledge/skid-control",
+    "/resources/cdl-general-knowledge/tire-blowout",
   ];
 
   return [

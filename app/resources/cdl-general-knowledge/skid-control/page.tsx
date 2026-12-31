@@ -279,6 +279,17 @@ export default function SkidControlPage() {
             .
           </li>
           <li>
+            <strong className="text-navy">A tire blew instead of sliding:</strong> that is a
+            different first move — grip, no brake, coast down — covered in{" "}
+            <a
+              href="/resources/cdl-general-knowledge/tire-blowout"
+              className="text-navy underline underline-offset-2"
+            >
+              CDL tire blowout: hold the wheel, stay off the brake
+            </a>
+            .
+          </li>
+          <li>
             <strong className="text-navy">Skid control sits inside General Knowledge:</strong> the
             full subject order is in{" "}
             <a
