@@ -275,6 +275,7 @@ export default function StoppingDistancePage() {
           { href: "/resources/cdl-general-knowledge/how-to-pass", label: "How to Pass the CDL General Knowledge Test" },
           { href: "/resources/cdl-air-brakes/abs", label: "CDL ABS: Control, Not a Shorter Stop" },
           { href: "/resources/cdl-written-test/tailgating-question", label: "The Tailgating Question, Explained" },
+          { href: "/resources/cdl-general-knowledge/night-driving-fog", label: "CDL Night Driving & Fog: Stop Within What You Can See" },
           { href: "/resources/cdl-study-guide", label: "California CDL Study Guide" },
         ]}
       />

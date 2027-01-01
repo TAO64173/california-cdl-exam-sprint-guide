@@ -449,6 +449,10 @@ export default function HowToPassGeneralKnowledgePage() {
             href: "/resources/cdl-general-knowledge/tire-blowout",
             label: "CDL Tire Blowout: Hold the Wheel, Stay Off the Brake",
           },
+          {
+            href: "/resources/cdl-general-knowledge/night-driving-fog",
+            label: "CDL Night Driving & Fog: Low Beams 250 Feet, Dim at 500 and 500",
+          },
           { href: "/resources/cdl-air-brakes/psi", label: "Air Brake PSI Numbers" },
           {
             href: "/resources/cdl-combination-vehicles/how-to-pass",

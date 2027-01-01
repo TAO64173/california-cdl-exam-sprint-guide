@@ -28,6 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/cdl-general-knowledge/downgrade-braking",
     "/resources/cdl-general-knowledge/skid-control",
     "/resources/cdl-general-knowledge/tire-blowout",
+    "/resources/cdl-general-knowledge/night-driving-fog",
   ];
 
   return [
