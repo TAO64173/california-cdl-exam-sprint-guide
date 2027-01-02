@@ -29,6 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/cdl-general-knowledge/skid-control",
     "/resources/cdl-general-knowledge/tire-blowout",
     "/resources/cdl-general-knowledge/night-driving-fog",
+    "/resources/cdl-general-knowledge/winter-driving",
   ];
 
   return [

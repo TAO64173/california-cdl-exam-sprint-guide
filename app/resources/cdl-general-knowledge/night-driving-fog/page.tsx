@@ -264,6 +264,17 @@ export default function NightDrivingFogPage() {
             .
           </li>
           <li>
+            <strong className="text-navy">Winter roads under the fog:</strong> the speed cuts —
+            one-third wet, half packed snow, crawl on ice — are in{" "}
+            <a
+              href="/resources/cdl-general-knowledge/winter-driving"
+              className="text-navy underline underline-offset-2"
+            >
+              CDL winter driving: 1/3 on wet, 1/2 on snow, crawl on ice
+            </a>
+            .
+          </li>
+          <li>
             <strong className="text-navy">
               Night and fog sit inside General Knowledge safe driving:
             </strong>{" "}

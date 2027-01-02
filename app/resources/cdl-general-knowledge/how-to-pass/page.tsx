@@ -453,6 +453,10 @@ export default function HowToPassGeneralKnowledgePage() {
             href: "/resources/cdl-general-knowledge/night-driving-fog",
             label: "CDL Night Driving & Fog: Low Beams 250 Feet, Dim at 500 and 500",
           },
+          {
+            href: "/resources/cdl-general-knowledge/winter-driving",
+            label: "CDL Winter Driving: Cut Speed by 1/3 Wet, 1/2 Snow, Crawl on Ice",
+          },
           { href: "/resources/cdl-air-brakes/psi", label: "Air Brake PSI Numbers" },
           {
             href: "/resources/cdl-combination-vehicles/how-to-pass",
